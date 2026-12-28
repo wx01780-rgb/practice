@@ -1,0 +1,22 @@
+# Confidential/local-only engineering and literature sources
+local_reference/
+# Python
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.venv/
+venv/
+# Secrets
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+# OS/editor
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+# Temporary training/checkpoint files; keep intentional checkpoints under runs/ with explicit tracking
+*.tmp
+*.log
