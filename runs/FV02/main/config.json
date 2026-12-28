@@ -1,0 +1,77 @@
+{
+  "group": "main",
+  "freeze": "3b614d52618aca7039e8cc5b7bba0d6a95adaf7f26eb730f1a1967eca6b394e9",
+  "protocol": {
+    "base": "159430b55b9dd093f3e2f805ea5b92eb13dd3a7c",
+    "registration_sha256": "3ac205fb867f4e346848be5a61be3fa23fd3bc771b84cadf5664ca9f1ec9d68a",
+    "inherit": "configs/protocol.json",
+    "environment": "FV01 original g=1, old action k=6*c+b",
+    "models": [
+      "MAPPO",
+      "Seq-MAPPO",
+      "PA-Base",
+      "PA-Feedback"
+    ],
+    "training_seed": 42,
+    "batches": 200,
+    "episodes": 4,
+    "T": 40,
+    "steps": [
+      4000,
+      16000,
+      32000
+    ],
+    "networks": [
+      [
+        74,
+        64,
+        64,
+        4
+      ],
+      [
+        40,
+        64,
+        64,
+        3
+      ],
+      [
+        63,
+        64,
+        64,
+        1
+      ]
+    ],
+    "actors": "compute then release, independent MAPPO, sampled one-hot proposal otherwise",
+    "messages": "current values; previous release initialized at 1; spare = max(cap-bg,0)",
+    "risk_input": "subtract minimum of each received vector, scale 1",
+    "guidance": "raw risk",
+    "kappa": 4,
+    "dfb_weight": 1,
+    "risk_steps": 3,
+    "discount": 0.95,
+    "selection": "lower WIN40 mean at 32000, exact tie PA-Base",
+    "evaluation": "sequential argmax, first index on ties; outcome-selected development only",
+    "stress": [
+      "capacity",
+      "arrivals",
+      "duration"
+    ],
+    "bootstrap": 10000,
+    "bootstrap_seed": 2049,
+    "tie": 1e-10,
+    "advantage": "comparator minus selected PA in percentage points",
+    "sensitivity": "drop two smallest and two largest advantages; also leave-one-out mean range"
+  },
+  "choice": {
+    "selected": "PA-Base",
+    "means": {
+      "PA-Base": 5.971083464021069,
+      "PA-Feedback": 8.59306522714264
+    },
+    "weights": "a6d3716e042c43021e0e6dcaa2a32250a697e6c0a56b9bdd967cae9a1946a26c",
+    "freeze": "3b614d52618aca7039e8cc5b7bba0d6a95adaf7f26eb730f1a1967eca6b394e9",
+    "development": "865e61df4d30b3bb636a4eb4e93b625432ffd33c14b43fbae497f1a6d49589c4",
+    "config": "39db9ca1b08ab38a468ff15fc3cff2996971805d3a83df6588df273761096551",
+    "registration": "3ac205fb867f4e346848be5a61be3fa23fd3bc771b84cadf5664ca9f1ec9d68a"
+  }
+}
