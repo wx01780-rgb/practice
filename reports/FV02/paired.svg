@@ -1,0 +1,66 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1040" height="480" viewBox="0 0 1040 480">
+<rect width="1040" height="480" fill="#fafbf9"/><g font-family="Segoe UI,Arial,sans-serif" fill="#162e47">
+<text x="36" y="45" font-size="26" font-weight="650" text-anchor="start">Paired advantage of PA-Base</text>
+<text x="36" y="76" font-size="16" font-weight="400" text-anchor="start">Comparator minus selected PA in CFL percentage points. Positive favors PA. Bars show paired 95% intervals.</text>
+<text x="36" y="457" font-size="15" font-weight="400" text-anchor="start">WIN40    /    40 outcome-selected scenarios    /    development evidence only</text>
+<path d="M262.5,98 L262.5,400" stroke="#d3dfe4" stroke-width="1"/>
+<text x="262.5" y="423" font-size="15" font-weight="400" text-anchor="middle">-2</text>
+<path d="M352.5,98 L352.5,400" stroke="#345f95" stroke-width="1.5"/>
+<text x="352.5" y="423" font-size="15" font-weight="400" text-anchor="middle">0</text>
+<path d="M442.5,98 L442.5,400" stroke="#d3dfe4" stroke-width="1"/>
+<text x="442.5" y="423" font-size="15" font-weight="400" text-anchor="middle">2</text>
+<path d="M532.5,98 L532.5,400" stroke="#d3dfe4" stroke-width="1"/>
+<text x="532.5" y="423" font-size="15" font-weight="400" text-anchor="middle">4</text>
+<path d="M622.5,98 L622.5,400" stroke="#d3dfe4" stroke-width="1"/>
+<text x="622.5" y="423" font-size="15" font-weight="400" text-anchor="middle">6</text>
+<path d="M712.5,98 L712.5,400" stroke="#d3dfe4" stroke-width="1"/>
+<text x="712.5" y="423" font-size="15" font-weight="400" text-anchor="middle">8</text>
+<text x="36" y="124" font-size="16" font-weight="600" text-anchor="start">FPR</text>
+<path d="M542.9241286238329,119 L745.5396420732632,119" stroke="#007869" stroke-width="3"/>
+<path d="M542.9241286238329,114 L542.9241286238329,124" stroke="#007869" stroke-width="2"/>
+<path d="M745.5396420732632,114 L745.5396420732632,124" stroke="#007869" stroke-width="2"/>
+<circle cx="644.7897031380694" cy="119" r="5" fill="#007869" stroke="white" stroke-width="1.5"/>
+<text x="775" y="124" font-size="16" font-weight="400" text-anchor="start">+6.495   [4.232, 8.734]</text>
+<text x="36" y="161" font-size="16" font-weight="600" text-anchor="start">GRAR</text>
+<path d="M434.3198297233045,156 L601.6819786563854,156" stroke="#007869" stroke-width="3"/>
+<path d="M434.3198297233045,151 L434.3198297233045,161" stroke="#007869" stroke-width="2"/>
+<path d="M601.6819786563854,151 L601.6819786563854,161" stroke="#007869" stroke-width="2"/>
+<circle cx="517.9488494315228" cy="156" r="5" fill="#007869" stroke="white" stroke-width="1.5"/>
+<text x="775" y="161" font-size="16" font-weight="400" text-anchor="start">+3.677   [1.818, 5.537]</text>
+<text x="36" y="198" font-size="16" font-weight="600" text-anchor="start">MAPPO</text>
+<path d="M488.07713473685243,193 L576.3891202345586,193" stroke="#007869" stroke-width="3"/>
+<path d="M488.07713473685243,188 L488.07713473685243,198" stroke="#007869" stroke-width="2"/>
+<path d="M576.3891202345586,188 L576.3891202345586,198" stroke="#007869" stroke-width="2"/>
+<circle cx="531.4838653118171" cy="193" r="5" fill="#007869" stroke="white" stroke-width="1.5"/>
+<text x="775" y="198" font-size="16" font-weight="400" text-anchor="start">+3.977   [3.013, 4.975]</text>
+<text x="36" y="235" font-size="16" font-weight="600" text-anchor="start">Seq-MAPPO</text>
+<path d="M488.07713473685243,230 L576.3891202345586,230" stroke="#007869" stroke-width="3"/>
+<path d="M488.07713473685243,225 L488.07713473685243,235" stroke="#007869" stroke-width="2"/>
+<path d="M576.3891202345586,225 L576.3891202345586,235" stroke="#007869" stroke-width="2"/>
+<circle cx="531.4838653118171" cy="230" r="5" fill="#007869" stroke="white" stroke-width="1.5"/>
+<text x="775" y="235" font-size="16" font-weight="400" text-anchor="start">+3.977   [3.013, 4.975]</text>
+<text x="36" y="272" font-size="16" font-weight="600" text-anchor="start">PA-Feedback</text>
+<path d="M395.94997458990116,267 L542.9651620184818,267" stroke="#007869" stroke-width="3"/>
+<path d="M395.94997458990116,262 L395.94997458990116,272" stroke="#007869" stroke-width="2"/>
+<path d="M542.9651620184818,262 L542.9651620184818,272" stroke="#007869" stroke-width="2"/>
+<circle cx="470.4891793404706" cy="267" r="5" fill="#007869" stroke="white" stroke-width="1.5"/>
+<text x="775" y="272" font-size="16" font-weight="400" text-anchor="start">+2.622   [0.966, 4.233]</text>
+<text x="36" y="309" font-size="16" font-weight="600" text-anchor="start">Risk-Base</text>
+<path d="M320.88827304239936,304 L409.7952907956214,304" stroke="#be5722" stroke-width="3"/>
+<path d="M320.88827304239936,299 L320.88827304239936,309" stroke="#be5722" stroke-width="2"/>
+<path d="M409.7952907956214,299 L409.7952907956214,309" stroke="#be5722" stroke-width="2"/>
+<circle cx="366.9630708870128" cy="304" r="5" fill="#be5722" stroke="white" stroke-width="1.5"/>
+<text x="775" y="309" font-size="16" font-weight="400" text-anchor="start">+0.321   [-0.702, 1.273]</text>
+<text x="36" y="346" font-size="16" font-weight="600" text-anchor="start">Risk-Feedback</text>
+<path d="M342.5218294296851,341 L434.88823053197433,341" stroke="#be5722" stroke-width="3"/>
+<path d="M342.5218294296851,336 L342.5218294296851,346" stroke="#be5722" stroke-width="2"/>
+<path d="M434.88823053197433,336 L434.88823053197433,346" stroke="#be5722" stroke-width="2"/>
+<circle cx="390.24477088602805" cy="341" r="5" fill="#be5722" stroke="white" stroke-width="1.5"/>
+<text x="775" y="346" font-size="16" font-weight="400" text-anchor="start">+0.839   [-0.222, 1.831]</text>
+<text x="36" y="383" font-size="16" font-weight="600" text-anchor="start">FV01-PA</text>
+<path d="M267.9306614013583,378 L366.0518425729522,378" stroke="#be5722" stroke-width="3"/>
+<path d="M267.9306614013583,373 L267.9306614013583,383" stroke="#be5722" stroke-width="2"/>
+<path d="M366.0518425729522,373 L366.0518425729522,383" stroke="#be5722" stroke-width="2"/>
+<circle cx="318.64559925834413" cy="378" r="5" fill="#be5722" stroke="white" stroke-width="1.5"/>
+<text x="775" y="383" font-size="16" font-weight="400" text-anchor="start">-0.752   [-1.879, 0.301]</text>
+</g></svg>

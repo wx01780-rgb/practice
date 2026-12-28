@@ -1,0 +1,43 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1040" height="480" viewBox="0 0 1040 480">
+<rect width="1040" height="480" fill="#fafbf9"/><g font-family="Segoe UI,Arial,sans-serif" fill="#162e47">
+<text x="36" y="45" font-size="26" font-weight="650" text-anchor="start">CFL by training checkpoint</text>
+<text x="36" y="76" font-size="16" font-weight="400" text-anchor="start">Lower is better. Both MAPPO variants agree at all three checkpoints. Selection uses only the last checkpoint.</text>
+<text x="36" y="457" font-size="15" font-weight="400" text-anchor="start">WIN40    /    40 outcome-selected scenarios    /    development evidence only</text>
+<path d="M85,390 L735,390" stroke="#d3dfe4" stroke-width="1"/>
+<text x="72" y="395" font-size="14" font-weight="400" text-anchor="end">4%</text>
+<path d="M85,353 L735,353" stroke="#d3dfe4" stroke-width="1"/>
+<text x="72" y="358" font-size="14" font-weight="400" text-anchor="end">5%</text>
+<path d="M85,316 L735,316" stroke="#d3dfe4" stroke-width="1"/>
+<text x="72" y="321" font-size="14" font-weight="400" text-anchor="end">6%</text>
+<path d="M85,279 L735,279" stroke="#d3dfe4" stroke-width="1"/>
+<text x="72" y="284" font-size="14" font-weight="400" text-anchor="end">7%</text>
+<path d="M85,242 L735,242" stroke="#d3dfe4" stroke-width="1"/>
+<text x="72" y="247" font-size="14" font-weight="400" text-anchor="end">8%</text>
+<path d="M85,205 L735,205" stroke="#d3dfe4" stroke-width="1"/>
+<text x="72" y="210" font-size="14" font-weight="400" text-anchor="end">9%</text>
+<path d="M85,168 L735,168" stroke="#d3dfe4" stroke-width="1"/>
+<text x="72" y="173" font-size="14" font-weight="400" text-anchor="end">10%</text>
+<path d="M85,131 L735,131" stroke="#d3dfe4" stroke-width="1"/>
+<text x="72" y="136" font-size="14" font-weight="400" text-anchor="end">11%</text>
+<text x="95" y="419" font-size="15" font-weight="400" text-anchor="middle">4,000 steps</text>
+<text x="407" y="419" font-size="15" font-weight="400" text-anchor="middle">16,000 steps</text>
+<text x="719" y="419" font-size="15" font-weight="400" text-anchor="middle">32,000 steps</text>
+<circle cx="95" cy="136.22175050709114" r="5" fill="#345f95" stroke="white" stroke-width="1.5"/>
+<path d="M95,136.22175050709114 L407,169.90540035261526" stroke="#345f95" stroke-width="3"/>
+<circle cx="407" cy="169.90540035261526" r="5" fill="#345f95" stroke="white" stroke-width="1.5"/>
+<path d="M407,169.90540035261526 L719,169.90540035261526" stroke="#345f95" stroke-width="3"/>
+<circle cx="719" cy="169.90540035261526" r="5" fill="#345f95" stroke="white" stroke-width="1.5"/>
+<text x="746" y="174.90540035261526" font-size="16" font-weight="600" text-anchor="start">MAPPO + Seq-MAPPO</text>
+<circle cx="95" cy="202.83964709362508" r="5" fill="#007869" stroke="white" stroke-width="1.5"/>
+<path d="M95,202.83964709362508 L407,194.7882681092437" stroke="#007869" stroke-width="3"/>
+<circle cx="407" cy="194.7882681092437" r="5" fill="#007869" stroke="white" stroke-width="1.5"/>
+<path d="M407,194.7882681092437 L719,317.06991183122045" stroke="#007869" stroke-width="3"/>
+<circle cx="719" cy="317.06991183122045" r="5" fill="#007869" stroke="white" stroke-width="1.5"/>
+<text x="746" y="322.06991183122045" font-size="16" font-weight="600" text-anchor="start">PA-Base</text>
+<circle cx="95" cy="328.43182106116575" r="5" fill="#be5722" stroke="white" stroke-width="1.5"/>
+<path d="M95,328.43182106116575 L407,273.7411291137382" stroke="#be5722" stroke-width="3"/>
+<circle cx="407" cy="273.7411291137382" r="5" fill="#be5722" stroke="white" stroke-width="1.5"/>
+<path d="M407,273.7411291137382 L719,220.0565865957223" stroke="#be5722" stroke-width="3"/>
+<circle cx="719" cy="220.0565865957223" r="5" fill="#be5722" stroke="white" stroke-width="1.5"/>
+<text x="746" y="225.0565865957223" font-size="16" font-weight="600" text-anchor="start">PA-Feedback</text>
+</g></svg>
