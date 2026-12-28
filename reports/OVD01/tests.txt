@@ -1,0 +1,10 @@
+test_all_stored_labels (test_ovd01.TestOVD.test_all_stored_labels) ... ok
+test_full_replay_and_aliases (test_ovd01.TestOVD.test_full_replay_and_aliases) ... ok
+test_no_future_or_identifier (test_ovd01.TestOVD.test_no_future_or_identifier) ... ok
+test_suffix_shared_prefix_and_denominator (test_ovd01.TestOVD.test_suffix_shared_prefix_and_denominator) ... ok
+test_terminal_cut (test_ovd01.TestOVD.test_terminal_cut) ... ok
+
+----------------------------------------------------------------------
+Ran 5 tests in 8.702s
+
+OK

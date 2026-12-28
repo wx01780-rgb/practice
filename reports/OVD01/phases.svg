@@ -1,0 +1,63 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1080" height="490" viewBox="0 0 1080 490">
+<rect width="1080" height="490" fill="#fbfcfa"/><g font-family="Segoe UI,Arial,sans-serif" fill="#162f47">
+<text x="30" y="44" font-size="27" font-weight="650" text-anchor="start">Where can a single action change improve CFL?</text>
+<text x="30" y="75" font-size="16" font-weight="400" text-anchor="start">Counts under adaptive continuation. A state may improve in several groups. No counts are added across groups.</text>
+<text x="40" y="127" font-size="16" font-weight="650" text-anchor="start">Steps</text>
+<text x="40" y="180" font-size="18" font-weight="600" text-anchor="start">0-9</text>
+<text x="40" y="250" font-size="18" font-weight="600" text-anchor="start">10-17</text>
+<text x="40" y="320" font-size="18" font-weight="600" text-anchor="start">18-25</text>
+<text x="40" y="390" font-size="18" font-weight="600" text-anchor="start">26-39</text>
+<text x="165" y="127" font-size="16" font-weight="650" text-anchor="start">Any improvement</text>
+<path d="M165,174 L300,174" stroke="#e4ebeb" stroke-width="17"/>
+<path d="M165,174 L284.8125,174" stroke="#162f47" stroke-width="17"/>
+<text x="311" y="179" font-size="15" font-weight="400" text-anchor="start">142/400</text>
+<path d="M165,244 L300,244" stroke="#e4ebeb" stroke-width="17"/>
+<path d="M165,244 L281.4375,244" stroke="#162f47" stroke-width="17"/>
+<text x="311" y="249" font-size="15" font-weight="400" text-anchor="start">138/320</text>
+<path d="M165,314 L300,314" stroke="#e4ebeb" stroke-width="17"/>
+<path d="M165,314 L293.25,314" stroke="#162f47" stroke-width="17"/>
+<text x="311" y="319" font-size="15" font-weight="400" text-anchor="start">152/320</text>
+<path d="M165,384 L300,384" stroke="#e4ebeb" stroke-width="17"/>
+<path d="M165,384 L267.09375,384" stroke="#162f47" stroke-width="17"/>
+<text x="311" y="389" font-size="15" font-weight="400" text-anchor="start">121/560</text>
+<text x="405" y="127" font-size="16" font-weight="650" text-anchor="start">Mapping only</text>
+<path d="M405,174 L540,174" stroke="#e4ebeb" stroke-width="17"/>
+<path d="M405,174 L502.875,174" stroke="#007569" stroke-width="17"/>
+<text x="551" y="179" font-size="15" font-weight="400" text-anchor="start">116</text>
+<path d="M405,244 L540,244" stroke="#e4ebeb" stroke-width="17"/>
+<path d="M405,244 L480.9375,244" stroke="#007569" stroke-width="17"/>
+<text x="551" y="249" font-size="15" font-weight="400" text-anchor="start">90</text>
+<path d="M405,314 L540,314" stroke="#e4ebeb" stroke-width="17"/>
+<path d="M405,314 L516.375,314" stroke="#007569" stroke-width="17"/>
+<text x="551" y="319" font-size="15" font-weight="400" text-anchor="start">132</text>
+<path d="M405,384 L540,384" stroke="#e4ebeb" stroke-width="17"/>
+<path d="M405,384 L485.15625,384" stroke="#007569" stroke-width="17"/>
+<text x="551" y="389" font-size="15" font-weight="400" text-anchor="start">95</text>
+<text x="630" y="127" font-size="16" font-weight="650" text-anchor="start">Release only</text>
+<path d="M630,174 L765,174" stroke="#e4ebeb" stroke-width="17"/>
+<path d="M630,174 L684.0,174" stroke="#b34f22" stroke-width="17"/>
+<text x="776" y="179" font-size="15" font-weight="400" text-anchor="start">64</text>
+<path d="M630,244 L765,244" stroke="#e4ebeb" stroke-width="17"/>
+<path d="M630,244 L698.34375,244" stroke="#b34f22" stroke-width="17"/>
+<text x="776" y="249" font-size="15" font-weight="400" text-anchor="start">81</text>
+<path d="M630,314 L765,314" stroke="#e4ebeb" stroke-width="17"/>
+<path d="M630,314 L680.625,314" stroke="#b34f22" stroke-width="17"/>
+<text x="776" y="319" font-size="15" font-weight="400" text-anchor="start">60</text>
+<path d="M630,384 L765,384" stroke="#e4ebeb" stroke-width="17"/>
+<path d="M630,384 L673.875,384" stroke="#b34f22" stroke-width="17"/>
+<text x="776" y="389" font-size="15" font-weight="400" text-anchor="start">52</text>
+<text x="845" y="127" font-size="16" font-weight="650" text-anchor="start">Both</text>
+<path d="M845,174 L980,174" stroke="#e4ebeb" stroke-width="17"/>
+<path d="M845,174 L921.78125,174" stroke="#6172a1" stroke-width="17"/>
+<text x="991" y="179" font-size="15" font-weight="400" text-anchor="start">91</text>
+<path d="M845,244 L980,244" stroke="#e4ebeb" stroke-width="17"/>
+<path d="M845,244 L925.15625,244" stroke="#6172a1" stroke-width="17"/>
+<text x="991" y="249" font-size="15" font-weight="400" text-anchor="start">95</text>
+<path d="M845,314 L980,314" stroke="#e4ebeb" stroke-width="17"/>
+<path d="M845,314 L939.5,314" stroke="#6172a1" stroke-width="17"/>
+<text x="991" y="319" font-size="15" font-weight="400" text-anchor="start">112</text>
+<path d="M845,384 L980,384" stroke="#e4ebeb" stroke-width="17"/>
+<path d="M845,384 L913.34375,384" stroke="#6172a1" stroke-width="17"/>
+<text x="991" y="389" font-size="15" font-weight="400" text-anchor="start">81</text>
+<text x="30" y="468" font-size="15" font-weight="400" text-anchor="start">WIN40   /   40 outcome-selected scenarios   /   diagnostics at observed states only</text>
+</g></svg>
