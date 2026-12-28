@@ -1,0 +1,45 @@
+{
+  "files": {
+    "environment.py": "4df3d8a425c8b71a6fd99adfa6bb590f968f75db60b50d29ce109b9eaf6ef8bb",
+    "learning.py": "bafc484ddd967ed53cedc7642b65a97747f8c2a24aeed3b047d820cd36c1f68f",
+    "mech01/dynamics.py": "884dc3207167465413108aae77aeadf7791d23cee19789290da1cf22cdc65087",
+    "configs/protocol.json": "83800cb88bea1bf6613e92be1ac3680a2979853840aae130e0425cf48a3d1630",
+    "configs/MECH01.json": "a3f39a2381c628598b7b279e591cf88989390b8dab6c0fb3035bbe51e2131d20",
+    "configs/registration.json": "eb27e52c0099b6850f857c72ed53478ac3ec1fc9c8e2e700964fdb6f1589362f",
+    "requirements.txt": "6fc2e05f10ad687d59c28a400622f80880829eb7332d22795d181338a6b38c7e",
+    "runs/MECH01/matched/cfl.csv": "5f7ec3408525b4f3bac02405ef888b1cf0e6023ba586079bda2afd7bfa0ce0cb",
+    "runs/FV01/PA-MAPPO/actors.pt": "180e2ef1584f26eaf06e2a22b0e7b6f0712beabcb0c8af92dc82cd9035022523",
+    "docs/FV02_TASKBOOK.md": "f1baeab4f6a6d45633ddf6bbfda8d7323fd8b18c8385d29ede8ed417a9ed7511",
+    "configs/FV02_protocol.json": "39db9ca1b08ab38a468ff15fc3cff2996971805d3a83df6588df273761096551",
+    "configs/FV02_registration.json": "3ac205fb867f4e346848be5a61be3fa23fd3bc771b84cadf5664ca9f1ec9d68a",
+    "tests/test_fv02.py": "06f48769b1bc0a91ca0286900c128288e16a798068fa69c3034bd2b2b30a3914",
+    "tests/test_fv02_gate.py": "038ed4f7edee52b673bf8d8b4594f3275ce2a0078a804d8f27be72fa7a818a44",
+    "fv02/__init__.py": "5f8e4cf4027c8cac29d31e5c389a6bd426cad64ff772fd5e57fa4cb71450d4e3",
+    "fv02/core.py": "5e5cefb6fbe69d4d828c7a66b19b34b64bc4c1e3c6b500731d60ebf9b6e124dc",
+    "fv02/policy.py": "1a83860b0d19439e10e54ac5fd6399a4cefa5272fb8679bbd9e5b043fc7cd9ff",
+    "fv02/train.py": "cb4c028c12f4a16b95312288d2bb5e81558f2a37e88cf0482c45ceb29092aa22",
+    "fv02/experiment.py": "6f3441af5962593884797e7ae1bca4a8685e8f09e23ab08bc47f66b15c91f005"
+  },
+  "weights": {
+    "MAPPO": {
+      "4000": "51c8fcfddd944db2779f0de41c09677ba70bed26a923c844ea47dc654dabf41d",
+      "16000": "45b00b86c0745c96d41315e5aa682f799578cffbaf404281f8389b06947a4d03",
+      "32000": "a62d0e0b7122f1c09eb32001d9d6c5a85d01be04b492fd42c5fe8b26ea5df966"
+    },
+    "Seq-MAPPO": {
+      "4000": "e383ded0628f6492ef5a0602c8c169059c7324a05fd6ae3cc79df75213fb0928",
+      "16000": "618980e420ac890328c0e77971be6aafc143ae5dceb6e999d8014ebe7f54da37",
+      "32000": "7af27a0f66b5c8c781b3a32cd30eb293c6f9c0b0ad9fa58acdb10fe53585e23d"
+    },
+    "PA-Base": {
+      "4000": "f0361125abcc0625577fb229a21e3a2f3a83752bd42af1b22e16a13598c802c4",
+      "16000": "cdbeebc39d4645b92950a72af4ad89bba9fa9ef0cd1dec812bf44eadb996290e",
+      "32000": "a6d3716e042c43021e0e6dcaa2a32250a697e6c0a56b9bdd967cae9a1946a26c"
+    },
+    "PA-Feedback": {
+      "4000": "fd13b43a35cc9b5361ef31634f53ae17357c0235e598c14e65636d68d57db72f",
+      "16000": "2651591d6249b8cbc9403a949aae4f5e8b3687e40e0a0c5ba318de5126ded8da",
+      "32000": "1546d0e311def41a11b3adbcdc3ef8bb6bab35ae8d65e6015871326181fabb25"
+    }
+  }
+}
