@@ -1,0 +1,5 @@
+# Preserve frozen SHA256 values on all platforms
+* -text
+*.pt binary
+*.gz binary
+*.py diff=python
