@@ -1,0 +1,119 @@
+{
+  "base": "7b67218123a6f79e68a2dbf58cc1ead1be722d23",
+  "branch": "ovd01-diagnosis",
+  "sha256": {
+    "configs/FV02_registration.json": "3ac205fb867f4e346848be5a61be3fa23fd3bc771b84cadf5664ca9f1ec9d68a",
+    "environment.py": "4df3d8a425c8b71a6fd99adfa6bb590f968f75db60b50d29ce109b9eaf6ef8bb",
+    "learning.py": "bafc484ddd967ed53cedc7642b65a97747f8c2a24aeed3b047d820cd36c1f68f",
+    "configs/protocol.json": "83800cb88bea1bf6613e92be1ac3680a2979853840aae130e0425cf48a3d1630",
+    "mech01/dynamics.py": "884dc3207167465413108aae77aeadf7791d23cee19789290da1cf22cdc65087",
+    "runs/FV01/PA-MAPPO/actors.pt": "180e2ef1584f26eaf06e2a22b0e7b6f0712beabcb0c8af92dc82cd9035022523",
+    "baseline/R17_reward/PA_R17.pt": "59e10e9b25dc9e6c59aa43d37ea92e31c54d0b8237c98172adec29c0ce6495c1",
+    "runs/MECH01/matched/cfl.csv": "5f7ec3408525b4f3bac02405ef888b1cf0e6023ba586079bda2afd7bfa0ce0cb",
+    "runs/FV02/main/cfl.csv": "7a0b8de3a810680b47c53a6e685e0319bc82ce97521b6f887b1f3aa5822a8c90"
+  },
+  "seeds": [
+    9400004,
+    9400006,
+    9400008,
+    9400012,
+    9400016,
+    9400020,
+    9400024,
+    9400026,
+    9400028,
+    9400030,
+    9400032,
+    9400036,
+    9400040,
+    9400043,
+    9400044,
+    9400048,
+    9400052,
+    9400054,
+    9400056,
+    9400058,
+    9400060,
+    9400061,
+    9400065,
+    9400068,
+    9400069,
+    9400070,
+    9400072,
+    9400075,
+    9400076,
+    9400077,
+    9400078,
+    9400080,
+    9400082,
+    9400084,
+    9400086,
+    9400088,
+    9400092,
+    9400098,
+    9400099,
+    9400100
+  ],
+  "sample": "WIN40 selected by historical wins; no extension, training or tuning",
+  "expected": {
+    "PA-MAPPO": 5.218763447539827,
+    "GRAR": 9.647724562499356
+  },
+  "replay_tol": 1e-08,
+  "tol": 1e-10,
+  "actions": [
+    0,
+    1,
+    2,
+    6,
+    7,
+    8,
+    12,
+    13,
+    14,
+    18,
+    19,
+    20
+  ],
+  "aliases": "k and k+3; exact full logit argmax then smallest original index; class probability is summed",
+  "horizon": [
+    3,
+    8,
+    16
+  ],
+  "discount": 0.95,
+  "weights": [
+    1,
+    1,
+    0.5
+  ],
+  "scores": "mixed risk / terminal shortfall; normalized by discount sum, truncate to remaining time. Also retain unchanged extrapolated 3-step original risk, actor-only and full. At 8 compare undiscounted shortfall for both continuations.",
+  "continuations": [
+    "repeat",
+    "frozen PA only at H8"
+  ],
+  "online": "current exogenous values held constant. No access to seed, future, fault schedule, original actions or reference.",
+  "tie_break": "prefer original class then smallest canonical k on predicted ties (absolute 1e-10); full always original 24 argmax. Worst means max regret within tied set; report global maximum too.",
+  "labels": [
+    "closed",
+    "fixed"
+  ],
+  "primary": "closed",
+  "phase_starts": [
+    0,
+    10,
+    18,
+    26
+  ],
+  "phase_ends": [
+    9,
+    17,
+    25,
+    39
+  ],
+  "statistics": "Average ranks, non-tied pair directions, regret and hit per state. Average within seed then equally over nonempty seeds. Counts are raw. Resample full paired rows. Improved subsets defined by each respective label. Positive contrasts = old diagnostic regret minus alternative.",
+  "bootstrap_seed": 2049,
+  "replicates": 10000,
+  "case_rule": "Original extrapolated risk minima disjoint from closed optimum, positive gain. Max and lower median gain (ascending). Ties seed then t. Alternative = smallest closed-optimal class. g0 replays each complete g1 sequence.",
+  "decision": "Check horizon, alignment, continuation, actor vs risk. Require paired support and fixed-label directional agreement for robust claims. No additional search."
+}
