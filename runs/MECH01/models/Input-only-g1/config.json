@@ -1,0 +1,127 @@
+{
+  "protocol": {
+    "seed": 42,
+    "scenario_limit": 1000000,
+    "batches": 25,
+    "episodes": 4,
+    "epochs": 4,
+    "lr": 0.0007,
+    "clip": 0.2,
+    "entropy": 0.01,
+    "value": 0.5,
+    "grad": 0.5,
+    "gamma": 1.0,
+    "lambda": 0.95,
+    "hidden": 64,
+    "guide": 4.0,
+    "risk": [
+      1.0,
+      1.0,
+      0.5
+    ],
+    "discount": 0.95,
+    "horizon": 3,
+    "T": 40,
+    "normal": [
+      0,
+      0,
+      1,
+      1,
+      2,
+      2,
+      3,
+      3,
+      4,
+      4
+    ],
+    "release": [
+      0.4,
+      0.7,
+      1.0
+    ],
+    "configs": 8,
+    "capacity_factor": 1.15,
+    "jitter": [
+      1,
+      1.1
+    ],
+    "migration": 0.8,
+    "loss": 0.75,
+    "interval": [
+      10,
+      18
+    ],
+    "arrival": [
+      1,
+      2,
+      3
+    ],
+    "prob": [
+      0.2,
+      0.6,
+      0.2
+    ],
+    "work": [
+      8,
+      12
+    ],
+    "feedback": [
+      2,
+      4
+    ],
+    "background": [
+      4,
+      8
+    ],
+    "buffer": 8,
+    "initial": 2.0,
+    "rate": 3,
+    "scale": [
+      100,
+      10,
+      12,
+      4,
+      8,
+      30,
+      4,
+      20,
+      3
+    ],
+    "risk_scale": [
+      50,
+      10
+    ],
+    "reference": [
+      0,
+      2
+    ],
+    "historical": [
+      9200001,
+      9200020
+    ],
+    "methods": [
+      "FPR",
+      "GRAR",
+      "MAPPO",
+      "PA-MAPPO"
+    ],
+    "stress": {
+      "capacity": {
+        "capacity": 0.9
+      },
+      "arrivals": {
+        "arrivals": 1.1
+      },
+      "duration": {
+        "end": 26
+      }
+    },
+    "bootstrap": 10000,
+    "resampling_seed": 1729,
+    "tie": 1e-10
+  },
+  "g": 1,
+  "variant": "Input-only",
+  "risk_input": true,
+  "guidance": false
+}
