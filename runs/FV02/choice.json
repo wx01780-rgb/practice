@@ -1,0 +1,12 @@
+{
+  "selected": "PA-Base",
+  "means": {
+    "PA-Base": 5.971083464021069,
+    "PA-Feedback": 8.59306522714264
+  },
+  "weights": "a6d3716e042c43021e0e6dcaa2a32250a697e6c0a56b9bdd967cae9a1946a26c",
+  "freeze": "3b614d52618aca7039e8cc5b7bba0d6a95adaf7f26eb730f1a1967eca6b394e9",
+  "development": "865e61df4d30b3bb636a4eb4e93b625432ffd33c14b43fbae497f1a6d49589c4",
+  "config": "39db9ca1b08ab38a468ff15fc3cff2996971805d3a83df6588df273761096551",
+  "registration": "3ac205fb867f4e346848be5a61be3fa23fd3bc771b84cadf5664ca9f1ec9d68a"
+}
