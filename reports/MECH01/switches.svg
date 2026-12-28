@@ -1,0 +1,47 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1100" height="385" viewBox="0 0 1100 385">
+<rect width="100%" height="100%" fill="#fafbf9"/>
+<g font-family="Segoe UI,Arial,sans-serif" fill="#17334a">
+<text x="28" y="41" font-size="26" font-weight="650" text-anchor="start">Risk features and logit guidance</text>
+<text x="28" y="72" font-size="16" font-weight="400" text-anchor="start">Full feedback only. Mean CFL (%) with scenario bootstrap intervals. Lower values indicate less loss.</text>
+<text x="805" y="107" font-size="15" font-weight="600" text-anchor="start">Mean    [95% interval]</text>
+<rect x="17" y="125" width="1066" height="46" fill="#eef3f3"/>
+<rect x="17" y="225" width="1066" height="46" fill="#eef3f3"/>
+<path d="M288.0,119 L288.0,323" stroke="#71889a" stroke-width="1.7"/>
+<text x="288.0" y="349" font-size="15" font-weight="400" text-anchor="middle">0</text>
+<path d="M361.53846153846155,119 L361.53846153846155,323" stroke="#d6dfe1" stroke-width="1"/>
+<text x="361.53846153846155" y="349" font-size="15" font-weight="400" text-anchor="middle">2</text>
+<path d="M435.0769230769231,119 L435.0769230769231,323" stroke="#d6dfe1" stroke-width="1"/>
+<text x="435.0769230769231" y="349" font-size="15" font-weight="400" text-anchor="middle">4</text>
+<path d="M508.61538461538464,119 L508.61538461538464,323" stroke="#d6dfe1" stroke-width="1"/>
+<text x="508.61538461538464" y="349" font-size="15" font-weight="400" text-anchor="middle">6</text>
+<path d="M582.1538461538462,119 L582.1538461538462,323" stroke="#d6dfe1" stroke-width="1"/>
+<text x="582.1538461538462" y="349" font-size="15" font-weight="400" text-anchor="middle">8</text>
+<path d="M655.6923076923076,119 L655.6923076923076,323" stroke="#d6dfe1" stroke-width="1"/>
+<text x="655.6923076923076" y="349" font-size="15" font-weight="400" text-anchor="middle">10</text>
+<path d="M729.2307692307693,119 L729.2307692307693,323" stroke="#d6dfe1" stroke-width="1"/>
+<text x="729.2307692307693" y="349" font-size="15" font-weight="400" text-anchor="middle">12</text>
+<text x="28" y="154" font-size="16" font-weight="600" text-anchor="start">Both off</text>
+<path d="M675.6083188779139,148 L729.5579099589586,148" stroke="#365e99" stroke-width="3"/>
+<path d="M675.6083188779139,142 L675.6083188779139,154" stroke="#365e99" stroke-width="2"/>
+<path d="M729.5579099589586,142 L729.5579099589586,154" stroke="#365e99" stroke-width="2"/>
+<circle cx="702.0875372244589" cy="148" r="6" fill="#365e99" stroke="white" stroke-width="1.5"/>
+<text x="805" y="154" font-size="16" font-weight="400" text-anchor="start">11.262   [10.542, 12.009]</text>
+<text x="28" y="204" font-size="16" font-weight="600" text-anchor="start">Risk input only</text>
+<path d="M683.7690352414002,198 L738.6200410592719,198" stroke="#365e99" stroke-width="3"/>
+<path d="M683.7690352414002,192 L683.7690352414002,204" stroke="#365e99" stroke-width="2"/>
+<path d="M738.6200410592719,192 L738.6200410592719,204" stroke="#365e99" stroke-width="2"/>
+<circle cx="710.5732932027123" cy="198" r="6" fill="#365e99" stroke="white" stroke-width="1.5"/>
+<text x="805" y="204" font-size="16" font-weight="400" text-anchor="start">11.493   [10.764, 12.255]</text>
+<text x="28" y="254" font-size="16" font-weight="600" text-anchor="start">Guidance only</text>
+<path d="M538.0245589502348,248 L566.7699498164734,248" stroke="#007969" stroke-width="3"/>
+<path d="M538.0245589502348,242 L538.0245589502348,254" stroke="#007969" stroke-width="2"/>
+<path d="M566.7699498164734,242 L566.7699498164734,254" stroke="#007969" stroke-width="2"/>
+<circle cx="552.2818018889527" cy="248" r="6" fill="#007969" stroke="white" stroke-width="1.5"/>
+<text x="805" y="254" font-size="16" font-weight="400" text-anchor="start">7.188   [6.800, 7.582]</text>
+<text x="28" y="304" font-size="16" font-weight="600" text-anchor="start">Both on</text>
+<path d="M474.0819710703083,298 L507.86571846202287,298" stroke="#007969" stroke-width="3"/>
+<path d="M474.0819710703083,292 L474.0819710703083,304" stroke="#007969" stroke-width="2"/>
+<path d="M507.86571846202287,292 L507.86571846202287,304" stroke="#007969" stroke-width="2"/>
+<circle cx="490.7734651262167" cy="298" r="6" fill="#007969" stroke="white" stroke-width="1.5"/>
+<text x="805" y="304" font-size="16" font-weight="400" text-anchor="start">5.515   [5.061, 5.980]</text>
+</g></svg>
