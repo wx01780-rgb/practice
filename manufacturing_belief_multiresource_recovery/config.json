@@ -1,0 +1,23 @@
+{
+ "base":"027cca549082794c2fa82c33e80d847b144a945d",
+ "branch":"experiment/belief-multiresource-active-recovery",
+ "seconds":300, "services":16, "primaries":8,
+ "demand":[[4,3,2],[2,5,1],[1,2,1],[3,2,3]],
+ "capacity":[[8,10,6],[7,8,5],[6,12,7],[9,7,4]],
+ "image":[30,22,12,25],"switch_fraction":0.2,
+ "rates":[[1,5,3,1],[1,2,7,1],[3,3,2,2],[1,4,2,5]],
+ "weights":[[2,4,3,1],[2,2,4,1],[4,3,2,2],[1,3,2,4]],
+ "phase":[[0.94,0.05,0.005,0.005],[0.005,0.95,0.04,0.005],[0.005,0.015,0.94,0.04],[0.05,0.005,0.005,0.94]],
+ "hidden":[[0.985,0.014,0.001],[0.080,0.900,0.020],[0.500,0.350,0.150]],
+ "hazard":[0.0005,0.004,0.08],"repair":0.03333333333333333,
+ "mu":[[0.20,0.05,0.25],[0.55,0.35,0.65],[0.90,0.80,0.95]],
+ "sigma":[0.12,0.12,0.15],"load_effect":[0.12,0.06,0.18],
+ "resource_price":1.5,"start_price":2,
+ "horizon":20,"paths":16,"forecast_seed":1601,
+ "protection_window":8,"hold_cost_seconds":[1,3,6],"release_threshold":[0,-2],
+ "sets":{"dev":[8100,50],"validation":[8200,50],"ID":[8300,200],"noise":[8400,100],"shock":[8500,100],"load":[8600,100],"startup":[8700,100]},
+ "noise_scale":2,"shock_hazard":0.20,"load_scale":[1.5,0.8,1.25,1.6],"image_scale":1.5,
+ "seed":11,"smoke_root":8000,"training_root":8050,"smoke_steps":2048,"steps":100000,"envs":8,"interval":10000,
+ "ppo":{"learning_rate":0.0003,"gamma":1.0,"gae_lambda":0.95,"n_steps":256,"batch_size":256,"n_epochs":5,"clip_range":0.2,"ent_coef":0.01},
+ "bootstrap":10000,"bootstrap_seed":20261230
+}
