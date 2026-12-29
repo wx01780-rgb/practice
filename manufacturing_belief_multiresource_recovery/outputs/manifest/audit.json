@@ -1,0 +1,72 @@
+{
+  "Reactive": {
+    "total": 586.366357142857,
+    "weighted": 341.22,
+    "resource": 233.5863571428571,
+    "busy": 22.26,
+    "waiting_busy": 12.18,
+    "waiting_capacity": 0.0,
+    "cpu_limit": 67.64,
+    "memory_limit": 37.18,
+    "bandwidth_limit": 11.38,
+    "evictions": 0.0,
+    "pre": 0.0,
+    "mean_us": 0.3502799999999999
+  },
+  "Risk-Greedy": {
+    "total": 588.7964285714286,
+    "weighted": 344.12,
+    "resource": 232.83642857142854,
+    "busy": 22.6,
+    "waiting_busy": 12.36,
+    "waiting_capacity": 0.0,
+    "cpu_limit": 66.62,
+    "memory_limit": 37.16,
+    "bandwidth_limit": 11.22,
+    "evictions": 0.0,
+    "pre": 0.18,
+    "mean_us": 1.1124
+  },
+  "Resource-Greedy": {
+    "total": 588.7707142857142,
+    "weighted": 344.12,
+    "resource": 232.81071428571428,
+    "busy": 22.6,
+    "waiting_busy": 12.36,
+    "waiting_capacity": 0.0,
+    "cpu_limit": 66.58,
+    "memory_limit": 36.92,
+    "bandwidth_limit": 11.22,
+    "evictions": 0.0,
+    "pre": 0.18,
+    "mean_us": 1.0875266666666668
+  },
+  "MPC": {
+    "total": 589.9356428571429,
+    "weighted": 335.46,
+    "resource": 239.31564285714285,
+    "busy": 25.76,
+    "waiting_busy": 12.1,
+    "waiting_capacity": 0.0,
+    "cpu_limit": 65.36,
+    "memory_limit": 36.16,
+    "bandwidth_limit": 11.74,
+    "evictions": 0.0,
+    "pre": 1.88,
+    "mean_us": 222.05634
+  },
+  "Clairvoyant": {
+    "total": 457.1826309523809,
+    "weighted": 152.26,
+    "resource": 292.88263095238096,
+    "busy": 25.58,
+    "waiting_busy": 4.44,
+    "waiting_capacity": 0.0,
+    "cpu_limit": 33.52,
+    "memory_limit": 46.8,
+    "bandwidth_limit": 56.88,
+    "evictions": 0.0,
+    "pre": 2.42,
+    "mean_us": 12.052719999999999
+  }
+}
