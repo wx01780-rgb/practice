@@ -1,0 +1,14 @@
+{
+  "seed": 11,
+  "envs": 8,
+  "steps": 2048,
+  "updates": 5,
+  "passed": true,
+  "seconds": 1.7882482999702916,
+  "validation_seconds": 0.0,
+  "parameters": 106834,
+  "torch": "2.8.0+cpu",
+  "device": "cpu",
+  "illegal": 0,
+  "root": 8000
+}
