@@ -1,0 +1,12 @@
+{
+  "run": "smoke",
+  "steps": 5000,
+  "train_seconds": 23.90456529997755,
+  "reset_check": true,
+  "seed": 11,
+  "parameters": 110994,
+  "last": "f9b0314fd4dbfc87cbb28905edc05119227c1d0cdc52c97feab779df44540ea9",
+  "n_envs": 8,
+  "last_rollout_steps": 113,
+  "wall_seconds": 24.07138949993532
+}

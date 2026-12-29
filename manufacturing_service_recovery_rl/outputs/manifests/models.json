@@ -3,5 +3,60 @@
     "path": "outputs/checkpoints/hist.joblib",
     "size": 1098157,
     "sha256": "a2d357f43bd708147a0368f49a9d17925086408c2481bad9a52f5355b27f0a47"
+  },
+  {
+    "path": "outputs/checkpoints/rp11_10000.zip",
+    "size": 1374554,
+    "sha256": "9fa48e2fd869e6a19781d9c967a57803f641a40716ffb9571f8ceba5fd626336"
+  },
+  {
+    "path": "outputs/checkpoints/rp11_15000.zip",
+    "size": 1374554,
+    "sha256": "bd3b987022d74075219c16990ae9171be79230f34db3c0ca2f7d7e73a60b7345"
+  },
+  {
+    "path": "outputs/checkpoints/rp11_20000.zip",
+    "size": 1374565,
+    "sha256": "1c38b677c0576609ee5c617de51878d58783f22169a8c7fe0b6ff2cc97e798af"
+  },
+  {
+    "path": "outputs/checkpoints/rp11_25000.zip",
+    "size": 1374555,
+    "sha256": "455a0604859f2e8742dd266787f384bd6f595dbda0068c9f8ccec4ce4b61c664"
+  },
+  {
+    "path": "outputs/checkpoints/rp11_30000.zip",
+    "size": 1374567,
+    "sha256": "6c6b939dbd85f710b5db9e818fec6a5c21f2aa3a8bf5a5de7af50de74a110b56"
+  },
+  {
+    "path": "outputs/checkpoints/rp11_35000.zip",
+    "size": 1374567,
+    "sha256": "ea164480f35919813fc53528880506e2be3b242062630a0161d8bedeab7a7b16"
+  },
+  {
+    "path": "outputs/checkpoints/rp11_40000.zip",
+    "size": 1374567,
+    "sha256": "3984e5e16fc7d6465b34a4d91c647c1d220801c30af0673128b4003a3d45c803"
+  },
+  {
+    "path": "outputs/checkpoints/rp11_45000.zip",
+    "size": 1374567,
+    "sha256": "0a696fbdbbae999fc86ddac975762adc3a39fa0d8fe15bc13ffdbea403ec7f3b"
+  },
+  {
+    "path": "outputs/checkpoints/rp11_5000.zip",
+    "size": 1374553,
+    "sha256": "89f3cbd646e22543ee0ba16dcb1889cb14753cfac49ef02ad54ba12fe3703a9e"
+  },
+  {
+    "path": "outputs/checkpoints/rp11_50000.zip",
+    "size": 1374551,
+    "sha256": "a83789a74c13b4e8ab69887f64abf7e754b854474e03a055afdd4c6523197ac2"
+  },
+  {
+    "path": "outputs/checkpoints/smoke_5000.zip",
+    "size": 1374548,
+    "sha256": "f9b0314fd4dbfc87cbb28905edc05119227c1d0cdc52c97feab779df44540ea9"
   }
 ]

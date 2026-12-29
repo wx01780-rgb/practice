@@ -1,0 +1,23 @@
+{
+  "run": "rp11",
+  "steps": 50000,
+  "train_seconds": 625.3521202000557,
+  "reset_check": true,
+  "seed": 11,
+  "parameters": 110994,
+  "last": "a83789a74c13b4e8ab69887f64abf7e754b854474e03a055afdd4c6523197ac2",
+  "n_envs": 8,
+  "last_rollout_steps": 106,
+  "best_step": 30000,
+  "best": "6c6b939dbd85f710b5db9e818fec6a5c21f2aa3a8bf5a5de7af50de74a110b56",
+  "extension_checks": {
+    "loss_trend": true,
+    "new_low": false,
+    "has_hits": true,
+    "invalid_below_half": false
+  },
+  "extension_signal": false,
+  "val_30000": 2086.56,
+  "val_50000": 2153.66,
+  "wall_seconds": 639.3016953999177
+}

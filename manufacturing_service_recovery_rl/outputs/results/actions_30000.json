@@ -1,0 +1,35 @@
+{
+  "steps": 30000,
+  "observations": 15000,
+  "submitted": {
+    "9": 6692,
+    "0": 3808,
+    "3": 394,
+    "15": 1017,
+    "12": 2220,
+    "13": 578,
+    "16": 78,
+    "8": 72,
+    "2": 141
+  },
+  "effective": {
+    "0": 14986,
+    "8": 8,
+    "2": 3,
+    "12": 2,
+    "3": 1
+  },
+  "reasons": {
+    "can_pre": 10136,
+    "release_not_warm": 10583,
+    "hold": 3808,
+    "pre_engine_busy": 113,
+    "pre_down": 342,
+    "ordinary_pre": 11,
+    "pre_already_occupied": 58,
+    "can_release": 943,
+    "pre_full": 82,
+    "release": 2,
+    "high_pre": 1
+  }
+}

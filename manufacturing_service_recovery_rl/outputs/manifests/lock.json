@@ -1,0 +1,16 @@
+{
+  "best": 30000,
+  "files": {
+    "configs/base.json": "e6e7238c241156b5a00323fc8b769e52acdd693df7081aee9205e7a19384c0a8",
+    "outputs/checkpoints/rp11_30000.zip": "6c6b939dbd85f710b5db9e818fec6a5c21f2aa3a8bf5a5de7af50de74a110b56",
+    "outputs/checkpoints/hist.joblib": "a2d357f43bd708147a0368f49a9d17925086408c2481bad9a52f5355b27f0a47",
+    "outputs/manifests/thresholds.json": "1647bcdd3118d8f5d9ffebab3aff9705a11bd4badca06b394c8bf132491ea047"
+  },
+  "test": [
+    "ID",
+    "noise",
+    "false",
+    "overlap",
+    "abrupt"
+  ]
+}
