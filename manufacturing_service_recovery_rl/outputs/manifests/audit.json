@@ -1,0 +1,14 @@
+{
+  "means": {
+    "Reactive": 2079.58,
+    "Random-Legal": 2667.68,
+    "Static-Warm": 2959.4,
+    "Threshold": 1916.94,
+    "History-Greedy": 1663.52,
+    "Predictive-Rollout": 1682.84,
+    "Clairvoyant": 1469.72
+  },
+  "hist": "a2d357f43bd708147a0368f49a9d17925086408c2481bad9a52f5355b27f0a47",
+  "config": "e6e7238c241156b5a00323fc8b769e52acdd693df7081aee9205e7a19384c0a8",
+  "thresholds": "1647bcdd3118d8f5d9ffebab3aff9705a11bd4badca06b394c8bf132491ea047"
+}
