@@ -1,0 +1,2 @@
+Verified models, locks, 600 common traces and 5400 episode logs
+Edge headless browser verified initial scene, three methods, all 600 scenes loaded, playback, pause, speed, single-step, median and worst selection, alternate checkpoint and transfer group navigation.

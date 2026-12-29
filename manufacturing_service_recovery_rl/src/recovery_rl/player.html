@@ -1,0 +1,111 @@
+<!doctype html>
+<html lang="zh-CN"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>恢复决策回放 · v1.2</title>
+<style>
+*{box-sizing:border-box}body{margin:0;background:#f2f5f6;color:#142f39;font:14px/1.55 "Microsoft YaHei",sans-serif;font-variant-numeric:tabular-nums}main{max-width:1400px;margin:auto;padding:20px 3%}header,.flex,.controls{display:flex;flex-wrap:wrap;align-items:center;gap:10px}header{justify-content:space-between;margin-bottom:16px}h1{font-size:25px;margin:0;font-weight:700}small,.muted{color:#536875;font-size:12px}strong{font-weight:600}button,select{font:inherit;color:inherit;background:white;border:1px solid #cdd8dd;padding:6px 11px;border-radius:7px;max-width:100%}button{cursor:pointer}button:hover,select:hover{border-color:#08776b}button#go{background:#066962;color:white;min-width:74px}input{flex:1;accent-color:#05776c;min-width:150px}.panel,article{background:white;border:1px solid #dbe4e6;border-radius:13px;padding:15px;min-width:0}.controls{margin-top:11px}.tag{color:#067267;background:#d9f1ec;padding:5px 10px;border-radius:6px;font-size:12px}#cards{display:grid;grid-template-columns:repeat(3,1fr);gap:12px;margin:12px 0}article:nth-child(2){border-top:3px solid #08776b}article select{font-weight:bold;width:100%;background:#f7fafb}.num{font-size:31px;font-weight:700}.stats{display:grid;grid-template-columns:repeat(3,1fr);border-bottom:1px solid #ddd;margin-bottom:9px;padding-bottom:8px}.stats b{font-size:18px}canvas{width:100%;display:block}.cells{display:grid;grid-template-columns:repeat(4,1fr);gap:4px;margin:7px 0}.cell{padding:4px 1px;text-align:center;font-size:12px;border-radius:5px}.action{min-height:48px;margin-top:8px;color:#13546a;font-size:13px}.legend{display:flex;gap:12px;flex-wrap:wrap;font-size:12px;margin-top:6px}.legend i{display:inline-block;width:11px;height:11px;margin-right:4px;border-radius:2px}.warn{color:#ad4527}#time{font-size:17px;font-weight:bold}footer{margin:12px 0;color:#536875;font-size:12px}.top{justify-content:space-between}#clock{font-size:18px;color:#08776b}.caption{font-size:12px;overflow-wrap:anywhere}#error{color:#ac4325} @media(max-width:900px){#cards{grid-template-columns:1fr}main{padding:10px}.panel,article{padding:11px}}
+</style><main>
+<header><div><h1>恢复决策回放</h1><small>制造信息服务　/　300 秒同步对照　/　v1.2</small></div><div class="tag">离线 · 合成仿真运行日志</div></header>
+<div id="error">正在载入本地记录…</div>
+<div class="panel">
+<div class="flex top"><div class="flex"><select id="group" aria-label="工况"></select><select id="index" aria-label="场景"></select></div>
+<div class="flex"><small>主测试定位</small><button id="first">首条</button><button id="median">中位差值</button><button id="worst">最大劣势</button></div></div>
+<div class="controls"><button id="go">▶ 播放</button><button id="back">−1 秒</button><button id="next">+1 秒</button><select id="speed" aria-label="速度"><option>1×</option><option selected>4×</option><option>10×</option><option>25×</option></select><input type="range" id="seek" min="0" max="299" value="0" aria-label="步号"><b id="time"></b></div>
+<div class="flex top" style="margin-top:12px"><strong>四个节点的监控与故障</strong><span id="clock"></span></div>
+<canvas id="tele" width="2200" height="255"></canvas>
+<div class="legend" id="telelegend"></div>
+</div>
+<div id="cards"></div><div class="legend" id="modelegend" style="margin:0 0 12px"></div>
+<div class="panel">
+<strong>累计总损失　<span class="muted">越低越好</span></strong>
+<canvas id="curve" width="2200" height="240"></canvas>
+<div id="methods" class="legend"></div></div>
+<footer><div id="identity" class="caption"></div>
+默认第三栏为主测试平均损失最低的非强化学习在线方法。中位与最大劣势按主测试中入选模型减该基线的损失排序。标为“未来诊断”的策略读取真实未来。早期、中期和末尾检查点只在主测试回放。<br>
+红色阴影与维修、虚警均为事后标注。遥测显示至千分位。卡片所列为当前秒结算结果，热切换时首个请求失败。单条回放不能代替总体比较。</footer>
+</main>
+<script>
+const el=id=>document.getElementById(id),keys=['空','启动','热备','切换','接管'],colors=['#e9eff2','#ffd990','#a4ded6','#ffb6a4','#a7c6f3'],line=['#325e96','#08776b','#b7671a']
+const names={3000:'主测试',4000:'高噪声',5000:'多虚警',6000:'高频重叠',7000:'全突发'}
+let db,config,tr,t=0,run=null,choices=[],sums=[],items=[]
+const label=k=>({RP11:'RecurrentPPO · 入选 '+config.step/1000+'k',RP5000:'早期 · 5k',RP25000:'中期 · 25k',RP50000:'末尾 · 50k',Clairvoyant:'未来诊断 · 不可部署'})[k]||k
+function legend(c,k){return '<span><i style="background:'+c+'"></i>'+k+'</span>'}
+function option(v,text){return '<option value="'+v+'">'+text+'</option>'}
+function axis(id){let c=el(id),a=c.getContext('2d');a.clearRect(0,0,c.width,c.height);return a}
+function bars(a,h,y){
+ a.font='21px sans-serif';a.fillStyle='#708794'
+ for(let i=0;i<=300;i+=30){let x=65+i*7;a.fillText(i,x-14,y);a.fillStyle='#dae4e6';a.fillRect(x,0,1,h);a.fillStyle='#708794'}
+ a.fillStyle='#173948';a.fillRect(65+t*7,0,3,h)
+}
+function draw(){
+ t=Math.max(0,Math.min(299,t));el('seek').value=t;el('time').textContent='t = '+t+' / 299'
+ el('clock').textContent='失效节点 '+tr.d[t].reduce((a,b)=>a+b,0)+' / 4'
+ let a=axis('tele');a.font='24px sans-serif'
+ for(let j=0;j<4;j++){
+  let y=55*(j+1);a.fillStyle='#364d59';a.fillText('N'+j,6,y-13)
+  tr.events.forEach(([n,k,s,f,e])=>{if(n!=j)return
+   if(k==1){a.fillStyle='#fff2cc';a.fillRect(65+s*7,y-48,7*(Math.min(f,300)-s),48)}
+   if(k!=1&&f<300){a.fillStyle='#ffded6';a.fillRect(65+f*7,y-48,7*(Math.min(e,300)-f),48);if(e<300){a.fillStyle='#08776b';a.fillRect(65+e*7,y-48,3,48)}}
+  })
+  for(let h=0;h<3;h++){a.strokeStyle=line[h];a.lineWidth=2;a.beginPath();tr.z.forEach((z,i)=>a.lineTo(65+7*i,y-47*z[j][h]/1000));a.stroke()}
+ }
+ bars(a,222,248)
+ choices.forEach((k,j)=>{
+  let arr=tr.m[k],r=arr[t],v=sums[j][t],u=r[8],action=u===0?'保持':u<=8?'预部署 S'+(u-1):'释放 S'+(u-9)
+  let pending=0,occ=0,html=''
+  for(let i=0;i<8;i++){
+   let down=tr.d[t][i>>1],unavail=down&&r[i]<3
+   if(down&&!r[i])pending++;if(r[i])occ++
+   html+='<div class="cell" style="background:'+colors[r[i]]+'">S'+i+' · '+keys[r[i]]+'<br><b class="'+(unavail?'warn':'')+'">'+(unavail?'不可用':r[i]==3?'0.2s 切换':'可用')+'</b></div>'
+  }
+  let info=[]
+  if(r[10]>=0)info.push('自动冷启动 S'+r[10])
+  if(r[11]>=0)info.push('驱逐 S'+r[11])
+  if(u!=r[9])action+='（无效，保持）'
+  if(r[9]>=1&&r[9]<=8){let next=tr.events.find(e=>e[0]==((u-1)>>1)&&e[1]!=1&&e[3]>t&&e[3]<300);info.push(next?'距下次失效 '+(next[3]-t)+' s':'回合内无后续故障')}
+  for(let i=0;i<8;i++){
+   if(r[i]==3)info.push('热切换 S'+i)
+   if(t>=4&&arr[t-4][9]==i+1)info.push('预部署完成 S'+i)
+  }
+  el('stats'+j).innerHTML='<div class="flex top"><div class="num">'+v[0]+'</div><small>累计总损失</small></div><div class="stats">'+['主请求失败','普通完成','当秒损失'].map((x,i)=>'<div><small>'+x+'</small><br><b>'+v[i+1]+'</b></div>').join('')+'</div><div class="flex top"><b>占槽 '+occ+' / 4</b><small>等待冷启动 '+pending+'</small></div><div class="cells">'+html+'</div><div class="action">'+action+'　'+info.join(' · ')+'</div>'
+  let b=axis('slot'+j)
+  arr.forEach((row,i)=>{for(let h=0;h<8;h++){b.fillStyle=colors[row[h]];b.fillRect(i*3,h*16,3,14);if(tr.d[i][h>>1]&&!row[h]){b.fillStyle='#bf4e36';b.fillRect(i*3,h*16,3,5)}}})
+  b.fillStyle='#142f39';b.fillRect(t*3,0,4,128)
+ })
+ let c=axis('curve'),mx=Math.max(...sums.map(s=>s[299][0]),1)
+ sums.forEach((s,j)=>{c.strokeStyle=line[j];c.lineWidth=5;c.beginPath();s.forEach((r,i)=>c.lineTo(65+i*7,206-r[0]*190/mx));c.stroke();c.fillStyle=line[j];c.beginPath();c.arc(65+7*t,206-s[t][0]*190/mx,8,0,7);c.fill()})
+ bars(c,210,234)
+}
+function update(){
+ choices=[0,1,2].map(j=>el('k'+j).value)
+ sums=choices.map(k=>{let v=[0,0,0];return tr.m[k].map((r,i)=>{
+  let f=0;for(let h=0;h<8;h++)if(tr.d[i][h>>1])f+=r[h]==3?1:r[h]==4?0:5
+  let l=r[12]+r[13]+r[14];v=[v[0]+l,v[1]+f,v[2]+8-r[13],l];return v
+ })})
+ el('methods').innerHTML=choices.map((k,i)=>legend(line[i],label(k)+' · 终值 '+sums[i][299][0])).join('')
+ draw()
+}
+function pause(){clearInterval(run);run=null;el('go').textContent='▶ 播放'}
+function load(){
+ pause();t=0;tr=items[+el('index').value]
+ el('identity').textContent='SeedSequence ['+tr.root+', '+tr.i+']　·　SHA256 '+tr.h
+ el('cards').innerHTML=[0,1,2].map(j=>'<article><select aria-label="对照策略 '+(j+1)+'" id="k'+j+'">'+Object.keys(tr.m).map(k=>option(k,label(k))).join('')+'</select><div id="stats'+j+'"></div><small>备用状态 · S0 至 S7，红点为等待</small><canvas width="900" height="128" id="slot'+j+'"></canvas></article>').join('')
+ ;['Reactive','RP11',config.strongest].forEach((k,j)=>{el('k'+j).value=k;el('k'+j).onchange=update})
+ update()
+}
+function group(i=0){items=db.filter(x=>x.root==el('group').value);el('index').innerHTML=items.map(x=>option(x.i,'场景 '+x.i)).join('');el('index').value=i;load()}
+async function init(){
+ let bytes=Uint8Array.from(atob('%%PAYLOAD%%'),c=>c.charCodeAt(0))
+ let data=await new Response(new Blob([bytes]).stream().pipeThrough(new DecompressionStream('gzip'))).json()
+ db=data.items;config=data.config
+ el('group').innerHTML=Object.entries(names).map(([v,k])=>option(v,k)).join('')
+ el('telelegend').innerHTML=['温度','错误率','时延','失效','虚警','维修'].map((k,i)=>legend([...line,'#ffded6','#fff2cc','#08776b'][i],k)).join('')
+ el('modelegend').innerHTML=keys.map((k,i)=>legend(colors[i],k)).join('')+legend('#bf4e36','等待冷启动');el('group').onchange=()=>group();el('index').onchange=load
+ for(let k of ['first','median','worst'])el(k).onclick=()=>{el('group').value=3000;group(config[k])}
+ el('go').onclick=()=>{if(run){pause();return}if(t==299)t=0;el('go').textContent='Ⅱ 暂停';run=setInterval(()=>{t++;draw();if(t==299)pause()},1000/parseInt(el('speed').value))}
+ el('speed').onchange=()=>{if(run){pause();el('go').click()}}
+ el('seek').oninput=()=>{pause();t=+el('seek').value;draw()}
+ el('next').onclick=()=>{pause();t++;draw()};el('back').onclick=()=>{pause();t--;draw()}
+ group();el('error').remove()
+}
+init().catch(e=>el('error').textContent='载入失败，请使用新版 Edge 或 Chrome。'+e)
+</script></html>
