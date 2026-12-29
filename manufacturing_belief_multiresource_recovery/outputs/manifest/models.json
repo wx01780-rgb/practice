@@ -1,0 +1,57 @@
+[
+  {
+    "file": "outputs/models/mask11_10000.zip",
+    "sha256": "cc62230c355fd22f2be9f4a800443471f92a0a5ccdf717a4d1bb830fc374121b",
+    "bytes": 1326284
+  },
+  {
+    "file": "outputs/models/mask11_100000.zip",
+    "sha256": "c54ca0e9779909d461bf1d65465df4b0a073749e3438f29895416129b1f936f5",
+    "bytes": 1326282
+  },
+  {
+    "file": "outputs/models/mask11_20000.zip",
+    "sha256": "9498846e40b0626c66a2e0404c2fb457e7a1b9a5832e5862180770ee3224b785",
+    "bytes": 1326284
+  },
+  {
+    "file": "outputs/models/mask11_30000.zip",
+    "sha256": "2bb5fda4bad726c6a961406c3004389def626137c6b8354a90431748b3b3a243",
+    "bytes": 1326284
+  },
+  {
+    "file": "outputs/models/mask11_40000.zip",
+    "sha256": "a45e0805605c49f7e199ada3022220b6513aa1be79baef798feaf330641a0fe1",
+    "bytes": 1326284
+  },
+  {
+    "file": "outputs/models/mask11_50000.zip",
+    "sha256": "ad9c76d5a4caf1509765edb504c134076a3286dd8744202365a31887c25714b1",
+    "bytes": 1326285
+  },
+  {
+    "file": "outputs/models/mask11_60000.zip",
+    "sha256": "e2345cbd36d0ab9d0fd98c85e1c2c5ab203ee7bb2e716da40fb9e1e6f776ab32",
+    "bytes": 1326285
+  },
+  {
+    "file": "outputs/models/mask11_70000.zip",
+    "sha256": "eb87de319a1893945685705a7ebaf73b5f517f8259d6d34430d82b2f12818eda",
+    "bytes": 1326297
+  },
+  {
+    "file": "outputs/models/mask11_80000.zip",
+    "sha256": "4ab142c4303aa0bfa53bd0b08af29bde2b2d21a2dd8c5865c399e71ae86dd4d0",
+    "bytes": 1326297
+  },
+  {
+    "file": "outputs/models/mask11_90000.zip",
+    "sha256": "5c9f4ef2886dc3dcaaff61bda9d66c79cd28e5cece81c38684415df32fe99494",
+    "bytes": 1326297
+  },
+  {
+    "file": "outputs/models/smoke11.zip",
+    "sha256": "0ab5c8869a1295586d12b92c6890df798eb404899019b110b7812a4f9579c036",
+    "bytes": 1326276
+  }
+]

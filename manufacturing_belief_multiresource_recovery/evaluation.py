@@ -3,6 +3,7 @@ from time import perf_counter_ns
 from policies import *
 from world import world
 import sys, itertools
+EVENTS={}
 NAMES=['Reactive','Risk-Greedy','Resource-Greedy','MPC','Clairvoyant']
 MODEL='MaskablePPO'
 
@@ -84,6 +85,8 @@ def replay(z,name,acts,us,steps,save=False):
         path.parent.mkdir(exist_ok=True,parents=True)
         np.savez_compressed(path,action=acts,auto=auto,eviction=eviction,mode=modes,position=pos,
              jobs=z.jobs,down=z.down,early=z.early,cost=loss,us=us,plan=steps)
+    if z.root>=8300:
+        EVENTS[z.root,z.index,name]=np.column_stack((acts,auto,eviction,us,steps,loss))
     planned=steps[:,1]>0
     return dict(root=z.root,index=z.index,hash=z.digest,method=name,training_seed=11 if name==MODEL else '',
         total=loss.sum(),weighted=loss[:,0].sum(),resource=loss[:,1].sum(),start_cost=loss[:,2].sum(),

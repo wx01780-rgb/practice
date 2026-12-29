@@ -1,0 +1,22 @@
+{
+  "checkpoint": "outputs/models/mask11_10000.zip",
+  "hashes": {
+    "config.json": "ec9d5ecfea9e630ba287f7d8d0320e0771b82a000534482f5081bdc8f454aa3c",
+    "engine.py": "9bc0c7e43e49f4458e5352d18db23aaf4f718758c9f5b53437e7701c162bbe0a",
+    "environment.py": "9fef68bfeb58c5795380a8a171b20f78d905f2ccb62118922d337ef15e0c4e1f",
+    "policies.py": "1e9c35c8d6749973edacb8f095a6ee72fd6b9dd099fe3a59807ee51e6e187c7c",
+    "world.py": "a5e9c606fd28a79c6af90190464f42e1895ef7099a85a1c0c1bede460c68c2fa",
+    "common.py": "bf759cda8fa1be6659f0897035d9da02869bc8a236c55451502281b4386a6fae",
+    "evaluation.py": "f26b978ea4f3646f340070f7d6674275377034e819c51f07ff710fbb91dddf92",
+    "train.py": "4a992a9189c944b7d427822fe568f44eeae0c56f4dd61512af24092b419caf8f",
+    "outputs/manifest/greedy.json": "c37da4549626dcf8be99ca848a4981120b1f3dc56415105573115eb6d7b9b3ab",
+    "outputs/models/mask11_10000.zip": "cc62230c355fd22f2be9f4a800443471f92a0a5ccdf717a4d1bb830fc374121b"
+  },
+  "sets": [
+    "ID",
+    "noise",
+    "shock",
+    "load",
+    "startup"
+  ]
+}

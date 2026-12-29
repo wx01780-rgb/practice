@@ -1,0 +1,17 @@
+{
+  "seed": 11,
+  "envs": 8,
+  "steps": 100000,
+  "updates": 245,
+  "passed": true,
+  "seconds": 34.21981430007145,
+  "validation_seconds": 4.096193099860102,
+  "parameters": 106834,
+  "torch": "2.8.0+cpu",
+  "device": "cpu",
+  "illegal": 0,
+  "root": 8050,
+  "best_step": 10000,
+  "validation_mean": 1145.956083333332,
+  "sha256": "cc62230c355fd22f2be9f4a800443471f92a0a5ccdf717a4d1bb830fc374121b"
+}
