@@ -1,0 +1,10 @@
+local/
+.venv/
+__pycache__/
+.pytest_cache/
+*.py[cod]
+outputs/raw/
+outputs/tb/
+*.tmp
+*.log
+.env*

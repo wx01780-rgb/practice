@@ -1,0 +1,12 @@
+torch==2.8.0
+gymnasium==1.2.0
+stable-baselines3==2.7.0
+sb3-contrib==2.7.0
+numpy==2.2.6
+numba==0.61.2
+pandas==2.3.3
+matplotlib
+scikit-learn==1.7.2
+tensorboard
+pytest
+PyYAML
