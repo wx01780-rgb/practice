@@ -1,0 +1,6 @@
+{
+ "python":"3.12.14","device":"cpu","cpu":"Intel Core i5-13500HX","logical_cpus":20,
+ "memory_KiB":16463352,"torch_threads":1,"blas_threads":1,
+ "git":"2.56.0.windows.4","git_lfs":"3.8.1","os":"Windows",
+ "scope":"Synthetic service requests only. Old worktree frozen in place with no active training."
+}

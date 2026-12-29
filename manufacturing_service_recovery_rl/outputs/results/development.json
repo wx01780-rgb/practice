@@ -1,0 +1,45 @@
+{
+  "examples": [
+    [
+      100,
+      72,
+      2
+    ],
+    [
+      4,
+      104,
+      2
+    ],
+    [
+      0,
+      26,
+      2
+    ]
+  ],
+  "telemetry_histogram_overlap": 0.7555582368574689,
+  "mean_warning": 14.994582264043341,
+  "simultaneous_seconds": [
+    28022,
+    21707,
+    8441,
+    1609,
+    221
+  ],
+  "ranges": [
+    [
+      1811,
+      3952
+    ],
+    [
+      1080,
+      3212
+    ]
+  ],
+  "gradual": 1756,
+  "false": 1751,
+  "sudden": 389,
+  "outages": 2052,
+  "full": 7399,
+  "blocked": 10156,
+  "evicted": 36
+}
