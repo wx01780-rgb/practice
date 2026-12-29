@@ -20,7 +20,14 @@ def metrics(tr,rows,name):
     np.testing.assert_array_equal(loss,a[:,12:15])
     np.testing.assert_allclose(-88*log[:,17],loss.sum(1),atol=1e-6)
     assert np.all((a[:,8]!=a[:,9])==log[:,16])
-    starts=(s==1)&(np.vstack([np.zeros((1,8)),s[:-1]])!=1)
+    # A repair coincident with completion can release and immediately
+    # rebuild the same service. Adjacent mode snapshots then both say BUILDING.
+    starts=np.zeros((300,8),dtype=int)
+    starts[cold,a[cold,10]]=1
+    starts[pre,a[pre,9]-1]=1
+    building=starts.copy()
+    for lag in (1,2,3):building[lag:]+=starts[:-lag]
+    np.testing.assert_array_equal(building,(s==1).astype(int))
     np.testing.assert_array_equal(starts.sum(1),loss[:,2])
     hits=censor=complete=not_recovered=short=0
     durations=[]

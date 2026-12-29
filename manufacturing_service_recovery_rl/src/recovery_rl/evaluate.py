@@ -6,7 +6,7 @@ from .scenarios import scenario
 from .predictor import predict,fit,quality
 from .baselines import greedy,grids,score_grid,sample_search,oracle
 from .simulator import initial,prepare,apply,legal
-from .metrics import record,save
+from .metrics import record,save,metrics
 
 METHODS=['Reactive','Random-Legal','Static-Warm','Threshold','History-Greedy','Predictive-Rollout','Clairvoyant']
 def load_set(label):
@@ -57,10 +57,17 @@ def baseline(tr,name,cfg,p,batch_us,ordinal):
 def evaluate(traces,g,cfg,file):
     rows=[]
     for i,tr in enumerate(traces):
-        start=time.perf_counter_ns()
-        p=predict(g,tr.z,~tr.down)
-        batch_us=(time.perf_counter_ns()-start)/300000
-        for name in METHODS:rows.append(baseline(tr,name,cfg,p,batch_us,i))
+        p=None
+        if tr.root<3000 or not all((OUT/'raw'/str(tr.root)/name/f'{i}.npz').exists() for name in METHODS):
+            start=time.perf_counter_ns()
+            p=predict(g,tr.z,~tr.down)
+            batch_us=(time.perf_counter_ns()-start)/300000
+        for name in METHODS:
+            path=OUT/'raw'/str(tr.root)/name/f'{i}.npz'
+            if tr.root>=3000 and path.exists():
+                rows.append(metrics(tr,np.load(path)['steps'],name))
+            else:
+                rows.append(baseline(tr,name,cfg,p,batch_us,i))
         if i%25==0:print(file,i+1,flush=True)
     table('results/'+file+'.csv',rows)
     result={name:float(np.mean([r['loss'] for r in rows if r['method']==name])) for name in METHODS}

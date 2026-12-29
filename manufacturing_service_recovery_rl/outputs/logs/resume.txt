@@ -1,0 +1,2 @@
+3349 prior episode logs unchanged
+[['outputs/raw/3000/Random-Legal/158.npz', 79, 2, -1], ['outputs/raw/5000/Random-Legal/77.npz', 164, 6, -1], ['outputs/raw/7000/Random-Legal/14.npz', 93, 6, -1]]
